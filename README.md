@@ -1,48 +1,36 @@
-# ⌨️ Typing Test Bangla English — Easy CV BD | টাইপিং টেস্ট বাংলা ইংরেজি
+# টাইপিং টেস্ট বাংলা ইংরেজি — Typing Test Bangla English Bangladesh
 
-![Easy CV BD](https://img.shields.io/badge/Easy%20CV%20BD-Bangladesh-0a7d42) ![Bangla + English](https://img.shields.io/badge/Bangla%20%2B%20English-Guide-blue) ![README Only](https://img.shields.io/badge/README-Only%20Demo-orange) ![No Source Code](https://img.shields.io/badge/No-Source%20Code-red)
+সরকারি চাকরি, ব্যাংক ও কম্পিউটার অপারেটর পদের ব্যবহারিক পরীক্ষায় **typing speed ও accuracy** দুটোই যাচাই করা হয়। Easy CV BD-এর **SpeedType Pro** টাইপিং টেস্টে অফিসিয়াল পরীক্ষার নিয়মে পুরো শব্দ গণনা করে WPM, নির্ভুলতা ও ভুল শব্দের সংখ্যা দেখানো হয় — লগইন ছাড়াই অনুশীলন করা যায়।
 
-**Test Bangla and English typing speed online** with the Easy CV BD typing test — practice for Bangladesh govt job, bank and computer-operator exams.
+👉 **[টাইপিং গতি পরীক্ষা করুন](https://easycvbd.com/tools/typing-test.php)**
 
-**Easy CV BD টাইপিং টেস্ট দিয়ে অনলাইনে বাংলা ও ইংরেজি টাইপিং গতি পরীক্ষা করুন** — বাংলাদেশের সরকারি চাকরি, ব্যাংক ও কম্পিউটার অপারেটর পরীক্ষার প্রস্তুতির জন্য।
+## টেস্টে যা আছে
 
-> ✅ Public demo/SEO guide only — README only, no source code. / শুধু পাবলিক ডেমো/SEO গাইড — শুধু README, সোর্স কোড নেই।
+- **তিনটি সময়ের ব্লক** — 1 Minute, 3 Minute ও 5 Minute Test Block; পরীক্ষার ধরন অনুযায়ী বেছে নিন
+- **Actual WPM** — স্পেস দিয়ে আলাদা করা প্রকৃত সম্পূর্ণ শব্দ গণনা করে প্রতি মিনিটে শব্দের গতি
+- **Word accuracy** — কত শতাংশ শব্দ নির্ভুল হয়েছে তার হিসাব
+- **Wrong words counter** — কতটি শব্দ ভুল হয়েছে তা আলাদাভাবে দেখা যায়
+- **Random passage** — প্রতিবার নতুন অনুচ্ছেদ আসে, মুখস্থ করে গতি বাড়ানোর সুযোগ নেই
+- **Reset workspace** — এক ক্লিকে নতুন করে টেস্ট শুরু করা যায়
 
-## 🔗 Links / লিংক
+## গণনার নিয়ম
 
-| Item | Link |
-|---|---|
-| 👉 Live tool / লাইভ টুল | https://easycvbd.com/tools/typing-test.php |
-| 🛠️ All tools / সব টুল | https://easycvbd.com/tools.php |
-| 🏠 Main site / মূল সাইট | https://easycvbd.com/ |
+অফিসিয়াল চাকরির পরীক্ষার মতোই এখানে একটি শব্দের যেকোনো অক্ষর ভুল হলে পুরো শব্দটিই ভুল ধরা হয়। তাই শুধু গতি নয়, নির্ভুলতার দিকেও সমান মনোযোগ দিতে হয় — ঠিক যেমনটা আসল পরীক্ষায় লাগে।
 
-## ✨ Features / 🇧🇩 ফিচারসমূহ
+## কীভাবে অনুশীলন করবেন
 
-| English | বাংলা |
-|---|---|
-| Bangla & English typing test | বাংলা ও ইংরেজি টাইপিং টেস্ট |
-| Speed & accuracy practice | গতি ও নির্ভুলতা অনুশীলন |
-| Govt job / computer operator prep | সরকারি চাকরি / কম্পিউটার অপারেটর প্রস্তুতি |
-| Mobile & computer friendly | মোবাইল ও কম্পিউটারে চলে |
+1. সময়ের ব্লক বেছে নিন (শুরুতে 1 minute, পরে 3–5 minute)।
+2. দেওয়া অনুচ্ছেদ দেখে টাইপ করুন।
+3. WPM, accuracy ও ভুল শব্দ দেখে প্রতিদিন অনুশীলন চালিয়ে যান।
 
-## 📝 How to use / কীভাবে ব্যবহার করবেন
+## সাধারণ প্রশ্ন
 
-1. 👉 Open the live tool, choose Bangla/English. / লাইভ টুল খুলে বাংলা/ইংরেজি বেছে নিন।
-2. ⌨️ Type the given text within time. / সময়ের মধ্যে দেওয়া লেখা টাইপ করুন।
-3. 📊 Check speed/accuracy, practice daily. / গতি/নির্ভুলতা দেখে প্রতিদিন অনুশীলন করুন।
+**কম্পিউটার অপারেটর পদের জন্য উপযোগী?**
+হ্যাঁ, সরকারি ও ব্যাংক চাকরির typing পরীক্ষার ধরনেই এটি সাজানো।
 
-## 🖼️ Screenshot / স্ক্রিনশট
+**বাংলা টাইপিং অনুশীলনও করা যাবে?**
+বাংলা লেখার জন্য [Avro to Bijoy Converter](https://easycvbd.com/tools/bangla_to_phonetic.php) দেখুন।
 
-Screenshot placeholder: live tool above; no screenshot file or source code here. / স্ক্রিনশট প্লেসহোল্ডার: লাইভ টুল উপরে; এখানে স্ক্রিনশট ফাইল বা সোর্স কোড নেই।
+---
 
-## 🔑 Keywords / কিওয়ার্ড
-
-`typing test bangla english` · `typing speed test bangladesh` · `টাইপিং টেস্ট` · `বাংলা টাইপিং গতি` · `easycvbd`
-
-## ❓ FAQ / সাধারণ প্রশ্ন
-
-| Question | প্রশ্ন | Answer / উত্তর |
-|---|---|---|
-| Free to start? | ফ্রি কি? | ✅ Yes, in the browser. / হ্যাঁ, ব্রাউজারেই। |
-| Bijoy/Avro? | বিজয়/অভ্র? | ⌨️ Practice as tool offers; check layout. / টুলের অপশন অনুযায়ী; লেআউট যাচাই করুন। |
-| Source code? | সোর্স কোড আছে কি? | ❌ No, README-only demo. / না, শুধু README ডেমো। |
+*Easy CV BD — typing test, CV ও career tools: [easycvbd.com](https://easycvbd.com/)*
